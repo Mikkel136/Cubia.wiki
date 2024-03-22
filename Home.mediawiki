@@ -4,7 +4,7 @@ Be sure to read [https://github.com/Mikkel136/Cubia?tab=readme-ov-file#cubia REA
 ----
 
 === 1. Server Software ===
-# [[server-software|What is PurpurMC?]]
+# [[server‐software|What is PurpurMC?]]
 # [[server-addons|Plugins, Data packs & Game rules]]
 # [[server-setup-guide|Setup & Configuration]]
 
