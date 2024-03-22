@@ -1,4 +1,4 @@
-'''[[Home|Cubia Wiki]]''' > '''[[server-software|Server Software]]'''
+'''[[Home|Cubia Wiki]]''' > '''[[server‐software|Server Software]]'''
 ----
 
 = Server Software =
